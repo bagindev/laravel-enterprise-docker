@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_OTHER",
+  "summary": "Nginx config for Laravel with PHP-FPM upstream",
+  "updatedAt": "2026-06-27T03:15:59.335435400Z"
+}
